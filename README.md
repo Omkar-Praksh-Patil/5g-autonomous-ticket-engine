@@ -4,6 +4,9 @@
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-XGBoost%20%7C%20Random%20Forest-1E88E5.svg?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-ChromaDB%20%7C%20Sentence--Transformers-4CAF50.svg?style=for-the-badge)
 
+<br>
+<img src="assets/dashboard_preview.png" alt="Streamlit NOC Dashboard" width="100%">
+<br>
 A production-grade, end-to-end Machine Learning and Retrieval-Augmented Generation (RAG) pipeline designed to act as an Autonomous Network Operations Center (NOC) Level 2 Engineer for 5G infrastructure.
 
 ## 🌟 Executive Summary
