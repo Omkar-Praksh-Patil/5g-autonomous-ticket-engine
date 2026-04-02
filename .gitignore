@@ -1,0 +1,23 @@
+# Ignore dataset files (Too large for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+
+# Ignore Machine Learning Binaries (Too large for GitHub)
+models/*.pkl
+
+# Ignore Vector Database Storage
+chroma_db/
+
+# Ignore Python Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Virtual Env
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store

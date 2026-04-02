@@ -1,0 +1,18 @@
+# Core Data Science
+pandas==2.2.*
+numpy==1.26.*
+scikit-learn==1.4.*
+
+# Machine Learning
+xgboost==2.0.*
+
+# Generative AI / RAG
+chromadb==0.5.*
+sentence-transformers==3.0.*
+langchain-community==0.2.*
+langchain-text-splitters==0.2.*
+markdown==3.6.*
+
+# Dashboard & UI
+streamlit==1.35.*
+plotly==5.22.*
