@@ -19,6 +19,36 @@ A production-grade, AI-powered Cognitive 5G NetOps and Autonomous Ticket Engine.
 *   **Database (Vector):** `chromadb`
 *   **Environment:** Virtual environments (`venv`)
 
+## 🏗️ Architecture
+
+```mermaid
+graph TD
+    subgraph Data_Layer [Data Layer]
+        A[5G Network Data] --> C[Data Fusion & Engineering]
+        B[Fault Simulation] --> C
+        C --> D[(Master Dataset)]
+    end
+
+    subgraph Intelligence_Layer [Intelligence Layer]
+        D --> E[XGBoost Classifier]
+        D --> F[Random Forest Regressor]
+        G[Vendor Manuals] --> H[ChromaDB Vector Store]
+        H --> I[Cross-Encoder Re-ranker]
+    end
+
+    subgraph Presentation_Layer [Presentation Layer]
+        E --> J[Streamlit Dashboard]
+        F --> J
+        I --> J
+        J --> K[SLA Impact & Automated Tickets]
+    end
+```
+
+The system operates in three distinct phases:
+1. **Data Engineering:** Combines raw telemetry with simulated fault signals to create a high-fidelity training set.
+2. **Intelligence Layer:** Dual-model approach for prediction (What happened? How long to fix?) coupled with a RAG pipeline for actionable intelligence.
+3. **Presentation Layer:** Real-time visualization and business impact quantification.
+
 ## 📂 Project Structure
 
 ```
